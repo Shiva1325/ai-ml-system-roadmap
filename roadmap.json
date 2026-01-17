@@ -1,0 +1,18 @@
+{
+  "AI_ML": [
+    "Math & Optimization",
+    "Classical Machine Learning",
+    "Deep Learning",
+    "NLP & Transformers",
+    "Computer Vision",
+    "MLOps & Deployment"
+  ],
+  "System_Design": [
+    "OS & Networking",
+    "Databases & Storage",
+    "Distributed Systems",
+    "High-Level Design",
+    "Low-Level Design",
+    "Scalability & Reliability"
+  ]
+}
